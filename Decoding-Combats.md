@@ -7,6 +7,9 @@ To view the combat encodings, we switch from `war.php` to `battle.php` and suppl
 
 > Graphical: https://www.lordswm.com/war.php?warid=936176823  
 > Encoding: https://www.lordswm.com/battle.php?warid=936176823
+> 
+> Private combat: https://www.lordswm.com/battle.php?warid=1116167882  
+> With CRC key: https://www.lordswm.com/battle.php?warid=1116167882&show_for_all=L7c829272b1
 </details>
 
 ## States
