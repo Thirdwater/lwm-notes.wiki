@@ -86,6 +86,26 @@ detectmagic(mname, k, i)
 ```
 
 ## `calccomsp.js`
+
+* Sound related functions
+* Parse luck/morale trigger commands
+* Parse most combat commands (move, damage, initiative shifts, etc.)
+* Determine nearest stack (madness, etc.)
+* Some registration combat related functions
+* Handle chat/log related functions
+
+```javascript
+calcdamage(/*stack id*/ i)
+process_luck(/*creature name*/ current)
+
+/* n, P, b, B, d, l, H, i, S, m, r, h, k, f, w, O, o,
+ * p, z, x, T, F, A, C, U, I, v, u, R, W, V, G, s, Y */
+calcComs(magicdam, was_v)
+
+getneardest(/*stack id*/ i)
+moveit(/*stack id*/ i, walk_spd)
+```
+
 ## `calcpossiblemagic.js`
 
 Empty file
