@@ -111,6 +111,18 @@ moveit(/*stack id*/ i, walk_spd)
 Empty file
 
 ## `attackmonster.js`
+
+* Calculate some abilities (lifeguard membrane, rage, etc.)
+* Handle various damage multipliers (abilities, talents, artifact bonuses, elemental bonuses, faction skill, current effects, etc.) (`attackmonster`)
+* Calculate elemental modifiers (`magicmod`)
+* Calculate immunity (`getattackimmune`)
+
+```javascript
+attackmonster(...)
+magicmod(...)
+getattackimmune(...)
+```
+
 ## `onmousemovep.js`
 ## `onmouseupp.js`
 ## `show_polep.js`
