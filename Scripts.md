@@ -125,4 +125,8 @@ getattackimmune(...)
 
 ## `onmousemovep.js`
 ## `onmouseupp.js`
+
+* Show stack information
+* Handle commands to the server (see [Communication Protocols](https://github.com/Thirdwater/lwm-notes/wiki/Communication-Protocols))
+
 ## `show_polep.js`
