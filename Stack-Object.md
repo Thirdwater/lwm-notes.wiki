@@ -24,29 +24,32 @@ stack.side             // 1 left, -1 right (check)
 stack.ret              // Retaliation flag
 
 // Stats
-stack.maxnumber        // Starting stack size
+stack.maxnumber        // Starting stack size (for units) (see spell power)
 stack.nownumber        // Current stack size
 
+// See show_polep::prepare_info for calculations
 stack.attack           // Stack's base attack
 stack.attackaddon      // Stack's additional attack (e.g. Chastise)
 stack.rageattack       // Stack's attack bonus from tribal spirits
 stack.attackmodifier
-
 stack.defence
 stack.defenceaddon
 stack.ragedefence
 stack.defencemodifier
+stack.mindam
+stack.mindamaddon
+stack.maxdam
+stack.maxdamaddon
+stack.ragedamage
 
 stack.realhealth       // Stack's original max hp (not effected by raise dead)
 stack.maxhealth        // Stack's current max hp (effected by raise dead)
 stack.nowhealth        // Stack's current hp
 stack.ragehp
 
-stack.mindam
-stack.mindamaddon
-stack.maxdam
-stack.maxdamaddon
-stack.ragedamage
+stack.maxnumber        // Stack's spell power (for commanding lord/lady) (see stack size)
+stack.addpower         // Stack's additional spell power
+
 
 /* https://dcdn.lordswm.com/js/show_polep.js
  * (maxinit + initaddon + initaddon2 + rageinit) * initmodifier * initmodifier2 * initmod2 */
